@@ -14,7 +14,7 @@ warnings.filterwarnings("ignore")
 # CONFIGURATION
 # ==========================================
 # Replace this with your actual Google AI Studio API Key
-YOUR_API_KEY = ""
+YOUR_API_KEY = os.environ.get("GEMINI_API_KEY")
 
 AUDIO_FILENAME = "temp_meeting_audio.wav"
 PDF_FILENAME = "Meeting_Summary.pdf"
